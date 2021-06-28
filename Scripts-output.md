@@ -1,10 +1,6 @@
 ### Scripts output
 
-#### Windows Proccess
-#### PowerShell
-#### Python
-#### Linux Shell
-In all of these above you can use default commands to write to output.
+**Windows Proccess, PowerShell, Python, Linux Shell** - In all of these you can use default commands to write to output.
 
 #### Javascript
 If you want to write to output just call log or logf function, the functions are defined in C# code.
