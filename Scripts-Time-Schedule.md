@@ -6,11 +6,11 @@ Scriper creates Task in Task Scheduler with user settings. The task runs Scriper
 ### Time Triggers
 Scriper supports five trigger types:
 
-Time: Starts the task a single time.
-Daily: Starts the task on a daily interval.
-Weekly: Starts the task on a weekly schedule.
-Monthly: Starts the task on a monthly schedule.
-Logon: Starts the task when a specific user logs on.
+* Time: Starts the task a single time.
+* Daily: Starts the task on a daily interval.
+* Weekly: Starts the task on a weekly schedule.
+* Monthly: Starts the task on a monthly schedule.
+* Logon: Starts the task when a specific user logs on.
 
 More: [Trigger Types](https://docs.microsoft.com/en-us/windows/win32/taskschd/trigger-types)
 
