@@ -1,3 +1,5 @@
+All scripts are saved in configuration file. After first start application creates **defaultScriper.config**, where are saved added scripts. You can add script throught UI pressing "Add Script" button (most top left) or edit the config file (in case you understant xml). At start Scriper is looking for config files in Config directory which is in same folder as .exe file. In Config directory you can have more configs and pick which one you want to use, but every config file has to ends with **"Scriper.config"**. 
+
 ### Configuration
 
 Mandatory attributes are **name** and **path**, name has to be unique, rest of attributes and elements are optional. See example below:
