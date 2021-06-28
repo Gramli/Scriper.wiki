@@ -15,3 +15,5 @@ Logon: Starts the task when a specific user logs on.
 More: [Trigger Types](https://docs.microsoft.com/en-us/windows/win32/taskschd/trigger-types)
 
 Their settings is pretty straightforward, but dont forget to press "Save" button after end of editing. 
+
+![Scriper Example](https://github.com/Gramli/Scriper/blob/master/Images/trigger_saving.png)
