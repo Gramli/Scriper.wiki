@@ -2,4 +2,4 @@ If you find any issue please report it to [Github Discussions](https://github.co
 
 You can open [Github Discussions](https://github.com/Gramli/Scriper/discussions) page from Scriper using report button.
 
-![Report Button](https://github.com/Gramli/Scriper/tree/master/Images/report.png)
+![Report Button](https://github.com/Gramli/Scriper/blob/master/Images/report.png)
