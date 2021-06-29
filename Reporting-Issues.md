@@ -1,0 +1,1 @@
+If you find any issue please report it to [Github Discussions](https://github.com/Gramli/Scriper/discussions) or create new Issue in [Github Issues](https://github.com/Gramli/Scriper/issues).
