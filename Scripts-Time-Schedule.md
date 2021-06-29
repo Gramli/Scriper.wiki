@@ -1,7 +1,9 @@
 Every script in Sciper can be scheduled to run in exact time, day, month, after logon ..
 
 ### How it Works
-Scriper creates Task in Task Scheduler with user settings. The task runs Scriper app with arguments (path to config and script name) then Scriper runs script and close itself. In case of error Scriper will create log it to logfile.
+Scriper creates Task in Task Scheduler with user settings. The task runs Scriper app with arguments (path to config and script name) then Scriper runs script and close itself. In case of error Scriper will create log to logfile.
+
+All Created Tasks you can find in TaskScheduler **ScriperTasks** folder.
 
 ### Time Triggers
 Scriper supports five trigger types:
