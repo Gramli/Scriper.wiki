@@ -1,5 +1,7 @@
 ## Welcome to the Scriper wiki!
 
+Don't forgot to run Scriper as Administrator!
+
 ![Scriper Example](https://github.com/Gramli/Scriper/blob/master/Images/scriper.png)
 
 ## Menu
