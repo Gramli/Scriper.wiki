@@ -4,4 +4,12 @@ Don't forgot to run Scriper as Administrator!
 
 ![Scriper Example](https://github.com/Gramli/Scriper/blob/master/Images/scriper.png)
 
-Are you tired from everyday searching application and scripts? Using Scriper you can manage and run all yours scripts or applications from one place. Scriper is capable to run js/python/powershell/windows process scripts or .exe applications. You can for example schedule script/app run through simple UI or hide Scriper into Tray Menu and run script/app from it and much more..
+Features
+Actual version supports these file extensions (scripts):
+
+Windows Proccess - .bat - Proccess
+PowerShell - .ps1, .ps2 - System.Management.Automation
+Python - .py - IronPython
+Exe - .exe - Proccess
+Javascript - .js - Jint
+Linux Shell - .sh - Proccess - on Windows You need to Enable the Linux Bash Shell in Windows 10
